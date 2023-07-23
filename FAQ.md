@@ -8,4 +8,4 @@ Not really. This LVM is partially built with the same tools as Wrapper: Offline 
 ## How do I run GoAnimate 2014?
 Navigate to your GoAnimate 2014 folder and open launch_goanimate.bat. It'll automate just about everything for you and, well, start GoAnimate 2014.
 ## Help, I'm having issues!
-If you're experiencing issues with GoAnimate 2014, create a new issue and we will look over it and fix it.
+If you're experiencing issues with GoAnimate 2014, create a new issue and we'll look over it and fix it.
